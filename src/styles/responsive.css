@@ -1,0 +1,520 @@
+
+/* TABLETS E CELULARES NAVBAR */
+
+@media (max-width: 1024px) { 
+
+  .navbar-container {
+    width: 90%;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+
+  .navbar nav {
+    position: absolute;
+    top: 60px;
+    left: 0;
+
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+
+    padding: 0;
+
+    background: rgba(8, 13, 22, 0.97);
+    backdrop-filter: blur(12px);
+
+    border-bottom: 1px solid transparent;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+
+    transition: all 0.3s ease;
+  }
+
+  .navbar nav.menu-open {
+    padding: 12px 0;
+
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+
+    border-bottom-color: rgba(255, 255, 255, 0.08);
+  }
+
+  .navbar nav a {
+    width: 100%;
+    padding: 14px 0;
+
+    text-align: center;
+  }
+
+  .navbar nav a::after {
+    display: none;
+  }
+
+  /* ANIMAÇÃO DO HAMBÚRGUER */
+
+  .menu-toggle.active span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  .menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .menu-toggle.active span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+}
+/* =========================
+   RESPONSIVIDADE HERO - TABLETS
+========================= */
+
+@media (max-width: 1024px) {
+  .hero-container {
+    grid-template-columns: 280px 1fr;
+    gap: 30px;
+  }
+
+  .hero-image {
+    width: 200px;
+    height: 200px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(42px, 5vw, 60px);
+  }
+}
+/* =========================
+   RESPONSIVIDADE HERO - MOBILE
+========================= */
+
+@media (max-width: 600px) {
+  .hero {
+    min-height: auto;
+    padding: 70px 0 100px;
+  }
+
+  .hero-container {
+    grid-template-columns: 1fr;
+    gap: 45px;
+    text-align: center;
+  }
+
+  .hero-image {
+    width: 180px;
+    height: 180px;
+  }
+
+  .hero-content {
+    max-width: 100%;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(38px, 9vw, 48px);
+    letter-spacing: -2px;
+  }
+
+  .hero-content h2 {
+    margin: 20px auto 0;
+    font-size: 18px;
+  }
+
+  .hero-content p {
+    font-size: 14px;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .scroll-indicator {
+    bottom: 20px;
+  }
+}
+/* =========================
+   RESPONSIVIDADE ABOUT - TABLETS
+========================= */
+
+@media (max-width: 1024px) {
+  .about {
+    padding: 80px 0;
+  }
+
+  .about-content {
+    gap: 30px;
+  }
+
+  .about-header {
+    padding-bottom: 35px;
+  }
+
+  .about-card {
+    height: auto;
+    min-height: 95px;
+    padding: 16px;
+  }
+}
+/* =========================
+   RESPONSIVIDADE ABOUT - MOBILE
+========================= */
+
+@media (max-width: 600px) {
+  .about {
+    padding: 65px 0;
+  }
+
+  .about-header {
+    padding-bottom: 25px;
+  }
+
+  .about-header h2 {
+    font-size: clamp(36px, 9vw, 44px);
+  }
+
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding-top: 20px;
+  }
+
+  .about-text {
+    gap: 18px;
+  }
+
+  .about-text p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .about-cards {
+    gap: 12px;
+  }
+
+  .about-card {
+    min-height: 90px;
+    padding: 16px 14px;
+  }
+}
+/* =========================
+   RESPONSIVIDADE SKILLS- TABLETS
+========================= */
+
+@media (max-width: 1024px) {
+  .skills {
+    padding: 90px 0;
+  }
+
+  .skills-grid {
+    column-gap: 35px;
+    row-gap: 25px;
+  }
+
+  .languages {
+    padding: 28px;
+  }
+
+  .languages-list {
+    justify-content: space-between;
+    gap: 25px;
+  }
+}
+/* =========================
+   RESPONSIVIDADE SKILLS - MOBILE
+========================= */
+
+@media (max-width: 600px) {
+  .skills {
+    padding: 65px 0;
+  }
+
+  .skills-header {
+    padding-bottom: 35px;
+  }
+
+  .skills-header h2 {
+    font-size: clamp(34px, 8vw, 42px);
+    line-height: 1.15;
+  }
+
+  .skills-header p {
+    font-size: 14px;
+    margin-top: 16px;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+    row-gap: 25px;
+  }
+
+  .languages {
+    margin-top: 50px;
+    padding: 24px 16px;
+  }
+
+  .languages-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-items: center;
+    column-gap: 15px;
+    row-gap: 35px;
+    margin-top: 30px;
+  }
+}
+/* =========================
+   RESPONSIVIDADE CERTIFICATES - TABLETS
+========================= */
+
+@media (max-width: 1024px) {
+  .certificates {
+    padding: 90px 0;
+  }
+
+  .certificates-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+
+  .certificate-card {
+    min-width: 0;
+  }
+
+  .certificate-info h3 {
+    font-size: 13px;
+  }
+}
+/* =========================
+   RESPONSIVIDADE CERTIFICATES- MOBILE
+========================= */
+
+@media (max-width: 600px) {
+  .certificates {
+    padding: 65px 0;
+  }
+
+  .certificates-header {
+    padding-bottom: 35px;
+  }
+
+  .certificates-header h2 {
+    font-size: clamp(34px, 8vw, 42px);
+    line-height: 1.15;
+  }
+
+  .certificates-header p {
+    font-size: 14px;
+    margin-top: 16px;
+  }
+
+  .certificates-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .certificate-card {
+    height: auto;
+    min-height: 155px;
+    padding: 14px 18px;
+  }
+
+  .certificate-info h3 {
+    font-size: 14px;
+  }
+
+  .certificate-info p {
+    font-size: 12px;
+  }
+
+  .certificate-credential {
+    opacity: 1;
+    transform: none;
+    font-size: 10px;
+  }
+}
+/* =========================
+   RESPONSIVIDADE PROJECTS  - TABLETS
+========================= */
+
+@media (max-width: 1024px) {
+  .projects {
+    padding: 90px 0;
+  }
+
+  .projects-grid {
+    gap: 18px;
+  }
+
+  .project-image {
+    height: 200px;
+  }
+
+  .project-content {
+    padding: 20px;
+  }
+
+  .all-projects {
+    margin-top: 65px;
+  }
+
+  .all-projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+
+  .project-filters {
+    gap: 10px;
+  }
+}
+/* =========================
+   RESPONSIVIDADE PROJETOS - MOBILE
+========================= */
+
+@media (max-width: 600px) {
+  .projects {
+    padding: 65px 0;
+  }
+
+  .projects-title {
+    font-size: clamp(38px, 9vw, 46px);
+  }
+
+  .projects-subtitle {
+    margin-top: 50px;
+    margin-bottom: 20px;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .project-image {
+    height: 200px;
+  }
+
+  .project-content {
+    padding: 18px;
+  }
+
+  .project-content h3 {
+    font-size: 19px;
+  }
+
+  .all-projects {
+    margin-top: 55px;
+  }
+
+  .all-projects-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .small-project-image {
+    height: 180px;
+  }
+
+  .small-project-link {
+    opacity: 1;
+    transform: none;
+  }
+}
+/* =========================
+   RESPONSIVIDADE CONTACT - TABLETS
+========================= */
+
+@media (max-width: 1024px) {
+  .contact {
+    padding: 90px 0;
+  }
+
+  .contact-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+
+  .contact-card {
+    padding: 14px;
+  }
+}
+/* =========================
+   RESPONSIVIDADE CONTACT - MOBILE
+========================= */
+
+@media (max-width: 600px) {
+  .contact {
+    padding: 65px 0;
+  }
+
+  .contact-title {
+    font-size: clamp(38px, 9vw, 46px);
+    letter-spacing: -2px;
+  }
+
+  .contact-description {
+    font-size: 13px;
+    margin-top: 18px;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    margin-top: 30px;
+  }
+
+  .contact-card {
+    padding: 13px;
+    gap: 13px;
+  }
+
+  .contact-info h3 {
+    font-size: 14px;
+  }
+
+  .contact-info p {
+    font-size: 11px;
+  }
+
+  .contact-arrow {
+    opacity: 1;
+    transform: none;
+  }
+}
+/* =========================
+   RESPONSIVIDADE FOOTER - TABLETS
+========================= */
+
+@media (max-width: 1024px) {
+  .footer {
+    padding: 28px 0;
+  }
+
+  .footer-container {
+    gap: 20px;
+  }
+}
+/* =========================
+   RESPONSIVIDADE FOOTER - MOBILE
+========================= */
+
+@media (max-width: 600px) {
+  .footer {
+    padding: 24px 0;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+
+  .footer-container p {
+    font-size: 10px;
+  }
+}
