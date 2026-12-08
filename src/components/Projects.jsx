@@ -115,11 +115,11 @@ const projects = [
 {
   year: "2026",
   title: "CineTrack",
-  description: "Dashboard desenvolvido com ajuda de API de filmes, onde você seleciona filmes que já assistiu, e registra e indica títulos semelhantes aos assistidos baseado na sessão favoritos.",
+  description: "Aplicação web para explorar filmes, gerenciar listas de títulos pendentes e assistidos, salvar favoritos e acompanhar estatísticas pessoais, utilizando a API do TMDB.",
   technologies: ["HTML", "CSS", "JavaScript", "REST API", "Figma"],
   image: ["/images/Projects/cinetrack/01-dashboard.png"],
   featured: false,
-  link: "#",
+  link: "https://cine-track-eta.vercel.app/",
 },
 ];
 
