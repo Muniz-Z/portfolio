@@ -74,7 +74,7 @@ const projects = [
     year: "2024",
     title: "NoCabide",
     description:
-      "E-commerce desenvolvido para venda de roupas femininas, com filtros, sacola e base na Morena-Rosa.",
+       "E-commerce de moda feminina inspirado na Morena Rosa, com catálogo de produtos, filtros de navegação e sacola de compras.",
     technologies: [
       "HTML",
       "CSS",
@@ -82,7 +82,7 @@ const projects = [
     ],
     image: ["/images/Projects/nocabide/01-home.png"],
     featured: false,
-    link: "#",
+    link: "https://no-cabide.vercel.app/",
   },
   {
   year: "2026",
@@ -210,49 +210,57 @@ const filteredProjects =
           </div>
           <div className="all-projects-grid">
 
-            {filteredProjects.map((project) => (
-              <article className="small-project-card" key={project.title}>
+{filteredProjects.map((project) => (
+  <a
+    href={project.link}
+    target="_blank"
+    rel="noopener noreferrer"
+    className="small-project-card-link"
+    key={project.title}
+  >
+    <article className="small-project-card">
 
-                {/* IMAGEM */}
-                <div className="small-project-image">
+      {/* IMAGEM */}
+      <div className="small-project-image">
 
-                  {project.image ? (
-                    <img src={project.image} alt={project.title} />
-                  ) : (
-                    <div className="project-image-placeholder">
-                      Preview do projeto
-                    </div>
-                  )}
+        {project.image ? (
+          <img src={project.image} alt={project.title} />
+        ) : (
+          <div className="project-image-placeholder">
+            Preview do projeto
+          </div>
+        )}
 
-                  <span className="small-project-year">
-                    {project.year}
-                  </span>
+        <span className="small-project-year">
+          {project.year}
+        </span>
 
-                  <a href={project.link} className="small-project-link">
-                    Ver projeto <span>→</span>
-                  </a>
+        <span className="small-project-link">
+          Ver projeto <span>→</span>
+        </span>
 
-                </div>
+      </div>
 
-                {/* CONTEÚDO */}
-                <div className="small-project-content">
+      {/* CONTEÚDO */}
+      <div className="small-project-content">
 
-                  <h3>{project.title}</h3>
+        <h3>{project.title}</h3>
 
-                  <p>{project.description}</p>
+        <p>{project.description}</p>
 
-                  <div className="project-technologies">
-                    {project.technologies.map((technology) => (
-                      <span key={technology}>
-                        {technology}
-                      </span>
-                    ))}
-                  </div>
+        <div className="project-technologies">
+          {project.technologies.map((technology) => (
+            <span key={technology}>
+              {technology}
+            </span>
+          ))}
+        </div>
 
-                </div>
+      </div>
 
-              </article>
-            ))}
+    </article>
+  </a>
+))}
 
           </div>
 

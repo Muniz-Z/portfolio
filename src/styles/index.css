@@ -1729,7 +1729,11 @@ cursor: pointer;
 .small-project-link span {
   font-size: 15px;
 }
-
+.small-project-card-link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
 .small-project-card:hover .small-project-link {
   opacity: 1;
   transform: translateY(0);
