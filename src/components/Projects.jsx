@@ -58,7 +58,6 @@ const projects = [
       "Desenvolvido para estudo, site streaming baseado no site oficial da Netflix.",
     technologies: [
         "HTML",
-      "React",
       "JavaScript",
       "CSS",
     ],
@@ -68,7 +67,7 @@ const projects = [
     "/images/Projects/netfake/04-app.png"],
     featured: true,
     theme: "netfake",
-    link: "#",
+    link: "https://netfake-bice.vercel.app/",
   },
 
   {
