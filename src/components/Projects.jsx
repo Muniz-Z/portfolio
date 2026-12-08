@@ -34,13 +34,13 @@ const projects = [
     year: "2025",
     title: "ComCripto",
     description:
-      "Dashboard de comparação de mercados de criptomoedas com gráficos ao vivo, portfólio simulado e alertas de preço. Puro front-end consumindo APIs públicas.",
+      "Plataforma para acompanhar o mercado de criptomoedas, consultar cotações, comparar ativos e visualizar gráficos históricos, utilizando dados da API CoinGecko.",
     technologies: [
-        "HTML",
-      "React",
-      "Chart.js",
-      "API REST",
-      "CSS Grid",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "REST API",
+    "Chart.js",
     ],
     images: ["/images/Projects/comcripto/01-dashboard.png",
     "/images/Projects/comcripto/02-compare.png", 
@@ -48,7 +48,7 @@ const projects = [
     "/images/Projects/comcripto/04-infos.png" ],
     featured: true,
     theme: "comcripto",
-    link: "#",
+    link: "https://com-cripto-backend.vercel.app/",
   },
 
   {
