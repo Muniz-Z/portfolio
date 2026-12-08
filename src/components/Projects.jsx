@@ -87,11 +87,11 @@ const projects = [
   {
   year: "2026",
   title: "Mood Tunes",
-  description: "Dashboard desenvolvido para se basear em sentimentos para criação de playlist diárias.",
-  technologies: ["HTML", "CSS", "JavaScript", "REST API", "Figma"],
+  description: "Aplicação web que conecta música e emoções, permitindo explorar playlists de acordo com o humor do usuário, com autenticação via Spotify.",
+  technologies: ["HTML", "CSS", "JavaScript", "Node.js", "Express", "Spotify API", "REST API", "Figma"],
   image: ["/images/Projects/moodtunes/01-dashboard.png"],
   featured: false,
-  link: "#",
+  link: "https://moodtunes-self.vercel.app/",
 },
 {
   year: "2024",
