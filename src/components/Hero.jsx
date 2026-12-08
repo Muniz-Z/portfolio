@@ -6,7 +6,7 @@ function Hero() {
         {/* FOTO */}
         <div className="hero-image-area">
           <img
-            src="/public/images/Hero/FotoPerfil.jpeg"
+            src="/images/Hero/FotoPerfil.jpeg"
             alt="Foto de perfil"
             className="hero-image"
           />

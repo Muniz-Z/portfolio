@@ -23,7 +23,7 @@ useEffect(() => {
 }, []);
   const certificates = [
     {
-      logo: "/public/images/certificates/Curso_em_Video.png",
+      logo: "/images/certificates/Curso_em_Video.png",
       category: "Front-end",
       title: "HTML5 & CSS3 [5/5 Módulos]",
       institution: "Curso em Vídeo",
@@ -31,7 +31,7 @@ useEffect(() => {
       color: "green",
     },
     {
-      logo: "/public/images/certificates/Curso_em_Video.png",
+      logo: "/images/certificates/Curso_em_Video.png",
       category: "Lógica",
       title: "JavaScript",
       institution: "Curso em Vídeo",
@@ -39,7 +39,7 @@ useEffect(() => {
       color: "green",
     },
     {
-      logo: "/public/images/certificates/UTFPR.png",
+      logo: "/images/certificates/UTFPR.png",
       category: "Lógica",
       title: "Aplicação de Paralelismo Em Python, C++ e Julia",
       institution: "Universidade Tecnológica Federal do Paraná",
@@ -47,7 +47,7 @@ useEffect(() => {
       color: "purple",
     },
     {
-      logo: "/public/images/certificates/Hastag_Treinamentos.jpg",
+      logo: "/images/certificates/Hastag_Treinamentos.jpg",
       category: "Back-end",
       title: "Python",
       institution: "Hastag Treinamentos",
