@@ -96,11 +96,11 @@ const projects = [
 {
   year: "2024",
   title: "Garagem Porecatu",
-  description: "E-commerce desenvolvido para venda e troca de carros e motos, com filtros e sequência de páginação.",
+  description:"Plataforma de compra e venda de carros e motos, com filtros de pesquisa, navegação por categorias e paginação de resultados.",
   technologies: ["HTML", "CSS", "JavaScript"],
   image: ["/images/Projects/garagemporecatu/01-filters.png"],
   featured: false,
-  link: "#",
+  link: "https://projeto-site-garagem.vercel.app/",
 },
 {
   year: "2025",
