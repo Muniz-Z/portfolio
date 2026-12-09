@@ -105,11 +105,10 @@ const projects = [
 {
   year: "2025",
   title: "ADV Araújo & Refosco",
-  description: "Projeto deenvolvido para oferta de serviços na área de direito, com cards, animações, formulários e um bom flow de visualização.",
-  technologies: ["HTML", "CSS", "JavaScript"],
+  description: "Site institucional desenvolvido para apresentar os serviços jurídicos do escritório, com cards informativos, animações, formulários de contato e navegação intuitiva.",
   image: ["/images/Projects/araujo&refosco/01-home.png"],
   featured: false,
-  link: "#",
+  link: "https://adv-araujo-refosco.vercel.app/",
 },
 {
   year: "2026",
