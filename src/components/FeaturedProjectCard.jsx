@@ -90,8 +90,8 @@ function FeaturedProjectCard({ project }) {
   <p>{project.description}</p>
 
   <div className="project-technologies">
-    {project.technologies.map((technology) => (
-      <span key={technology}>{technology}</span>
+    {(project.technologies || []).map((technology) => (
+  <span key={technology}>{technology}</span>
     ))}
   </div>
 

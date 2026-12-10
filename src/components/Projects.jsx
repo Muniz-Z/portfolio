@@ -107,6 +107,7 @@ const projects = [
   title: "ADV Araújo & Refosco",
   description: "Site institucional desenvolvido para apresentar os serviços jurídicos do escritório, com cards informativos, animações, formulários de contato e navegação intuitiva.",
   image: ["/images/Projects/araujo&refosco/01-home.png"],
+  technologies: ["HTML", "CSS", "JavaScript"],
   featured: false,
   link: "https://adv-araujo-refosco.vercel.app/",
 },
@@ -248,11 +249,10 @@ const filteredProjects =
         <p>{project.description}</p>
 
         <div className="project-technologies">
-          {project.technologies.map((technology) => (
-            <span key={technology}>
-              {technology}
-            </span>
+          {(project.technologies || []).map((technology) => (
+           <span key={technology}>{technology}</span>
           ))}
+
         </div>
 
       </div>
